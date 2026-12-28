@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cineris Studio</title>
+<meta name="description" content="Cineris Studio makes Pool Noir, a pool game with a crime story in it, and DewDrift, a race between two raindrops.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cineris Studio">
+<meta property="og:description" content="Two games so far. One is about revenge. The other is about rain.">
+<meta property="og:url" content="https://prantoshpranb.github.io/cineris-studio/">
+<meta property="og:image" content="https://prantoshpranb.github.io/cineris-studio/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://prantoshpranb.github.io/cineris-studio/">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/touch-icon.png">
+<link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="studio">
+  <div class="mark">
+    <img src="img/mark.webp" width="1400" height="1335" alt="" fetchpriority="high">
+    <canvas id="ash" aria-hidden="true"></canvas>
+  </div>
+  <div class="studio-words">
+    <h1><img src="img/wordmark.webp" width="1100" height="213" alt="Cineris Studio"></h1>
+    <p>Two games so far. One is about <a href="#pool-noir">revenge</a>. The other is about <a href="#dewdrift">rain</a>.</p>
+  </div>
+</header>
+
+<main>
+
+<section class="noir" id="pool-noir" aria-labelledby="noir-name">
+  <h2 class="offscreen" id="noir-name">Pool Noir</h2>
+
+  <div class="title-film">
+    <img src="img/title-still.webp" width="1600" height="900" alt="An old ivory cue ball on green cloth under the words Pool Noir." loading="lazy">
+    <video src="film/pool-noir-title.mp4" width="1600" height="900" muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+  </div>
+  <p class="noir-lead">A pool game with a crime story in it. Coming to iPhone, iPad and Mac in 2027.</p>
+
+  <div class="page" role="group" aria-label="The first comic page of the game">
+    <img class="panel wide" src="img/bar-1.webp" width="1899" height="465" loading="lazy" alt="A crowded American bar at night, rain on the windows, a pool table lit at the back.">
+    <img class="panel" src="img/bar-2.webp" width="625" height="572" loading="lazy" alt="A man in a brown jacket laughs with a friend over a beer.">
+    <img class="panel" src="img/bar-3.webp" width="618" height="575" loading="lazy" alt="A woman with a whiskey looks over her shoulder at him. She says: You play?">
+    <img class="panel" src="img/bar-4.webp" width="628" height="575" loading="lazy" alt="He looks back at her. He says: A little. The caption reads: It wasn't a little.">
+  </div>
+
+  <div class="telling">
+    <p class="strip">He’d been watching from the end of the bar all night. Good suit. No hurry.</p>
+    <p class="strip">Nobody had ever taken me apart like that.</p>
+    <p class="strip">Then I saw the ring.</p>
+    <p class="premise">He was six the last time he saw it, on the hand of the man holding his, a moment before the bomb went off. Now he has a ring to look for and a city to look in, and the people who know anything there will only talk over a game of pool.</p>
+  </div>
+
+  <div class="table">
+    <img src="img/table.webp" width="2200" height="1005" loading="lazy" alt="In the game: the cue lined up behind the cue ball on an olive table, the rack just broken, bar stools behind.">
+    <div class="table-under">
+      <div class="table-words">
+        <p>It’s 8-ball and 9-ball, and every room’s table plays its own way. There’s no music while you shoot, only the room. In the Breakroom that means the ceiling fan and a jeepney going past. In the Red Room it’s cards, ice, and somebody’s lighter.</p>
+        <p>The other player watches every shot and will tell you what they thought of it. If that gets to you, there’s a setting for it.</p>
+      </div>
+      <dl class="tab">
+        <div><dt>Price</dt><dd>Free</dd></div>
+        <div><dt>Ads</dt><dd>None</dd></div>
+        <div><dt>For sale</dt><dd>Looks. Nothing that helps you win.</dd></div>
+        <div><dt>After the story</dt><dd>After Hours: practice, friends, ranked games online</dd></div>
+        <div><dt>For</dt><dd>Grown-ups. Mature themes, alcohol, gambling with make-believe money.</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="city-words">
+    <h3>Port Aurora</h3>
+    <p>Four rooms, each one harder to get into than the last. Pick a light.</p>
+  </div>
+  <div class="city" id="city">
+    <div class="city-map">
+      <img src="img/port-aurora.webp" width="1695" height="1013" loading="lazy" alt="Port Aurora from the air at night: crowded rooftops, a river, a tall hotel, a warehouse glowing red by the docks and a domed observatory on the hill.">
+      <button class="pin" type="button" data-room="breakroom" style="--x:39.2%;--y:57%;--light:#ffb84d">The Breakroom</button>
+      <button class="pin" type="button" data-room="red" style="--x:61.4%;--y:75%;--light:#ff3b40">The Red Room</button>
+      <button class="pin" type="button" data-room="meridian" style="--x:76.6%;--y:39%;--light:#ffd173">The Meridian</button>
+      <button class="pin" type="button" data-room="observatory" style="--x:90.6%;--y:20%;--light:#b9d2ff">The Observatory</button>
+    </div>
+    <img class="room" id="room-breakroom" data-src="img/room-breakroom.webp" width="1800" height="1018" alt="In the game: the Breakroom’s worn green table from above, on a checkered floor.">
+    <img class="room" id="room-red" data-src="img/room-red.webp" width="1800" height="1015" alt="In the game: the Red Room, a dark red table in front of a long lit bar and a neon sign.">
+    <img class="room" id="room-meridian" data-src="img/room-meridian.webp" width="1800" height="1012" alt="In the game: the Meridian, a brass-cornered table by tall windows over the harbor.">
+    <img class="room" id="room-observatory" data-src="img/room-observatory.webp" width="1800" height="1013" alt="In the game: the Observatory, a black table beneath a brass telescope, a woman in red waiting with her cue.">
+    <p class="city-line" aria-live="polite" id="city-line"></p>
+    <button class="leave" type="button" hidden>Back to the city</button>
+  </div>
+
+  <div class="cast">
+    <h3>Some of the people in your way</h3>
+    <ul>
+      <li style="--tall:.92"><img src="img/cast-jun.webp" width="337" height="1006" loading="lazy" alt=""><b>Jun</b><span>Drives a jeepney. Laughs with his whole face.</span></li>
+      <li style="--tall:.904"><img src="img/cast-mara.webp" width="315" height="988" loading="lazy" alt=""><b>Mara</b><span>Tends the bar. Looks at you like she’s already read your tab.</span></li>
+      <li style="--tall:.904"><img src="img/cast-bong.webp" width="395" height="988" loading="lazy" alt=""><b>Bong</b><span>Counts money like he’s already won it.</span></li>
+      <li style="--tall:.885"><img src="img/cast-emil.webp" width="309" height="967" loading="lazy" alt=""><b>Tatay Emil</b><span>An old champion. Rests both hands on his cue like it’s a walking stick.</span></li>
+      <li style="--tall:.915"><img src="img/cast-isabel.webp" width="407" height="1000" loading="lazy" alt=""><b>Isabel</b><span>Smiles like losing was part of the plan.</span></li>
+      <li style="--tall:1"><img src="img/cast-dante.webp" width="401" height="1093" loading="lazy" alt=""><b>Dante</b><span>Stands at the Red Room’s door like the room belongs to him.</span></li>
+      <li style="--tall:.91"><img src="img/cast-rico.webp" width="313" height="995" loading="lazy" alt=""><b>Rico</b><span>Takes the bets. Talks when he’s scared.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="drift" id="dewdrift" aria-labelledby="drift-name">
+  <div class="window">
+    <div class="pane" id="pane">
+      <img class="view" src="img/win-front.webp" width="900" height="1440" alt="A wet front path and a small house across the road, through a rainy window." loading="lazy">
+      <canvas id="glass" aria-hidden="true"></canvas>
+      <img class="sill" id="sill" src="img/sill-3.webp" width="1200" height="250" alt="" loading="lazy">
+      <div class="race">
+        <p class="clock" id="clock" aria-hidden="true"></p>
+        <div class="ask" id="ask" hidden>
+          <p id="ask-words">which one is yours</p>
+          <div><button type="button" data-side="0">Left</button><button type="button" data-side="1">Right</button></div>
+        </div>
+      </div>
+    </div>
+    <p class="offscreen" aria-live="polite" id="race-said"></p>
+  </div>
+
+  <div class="drift-words">
+    <h2 id="drift-name">DewDrift</h2>
+    <p class="drift-lead">Rain on a window, and two drops at the top of it. Pick one.</p>
+    <p>You don’t steer it. It runs, it stalls where the glass is dry, it finds the water another drop left and takes it. You get five strokes of your finger. A drop that meets one runs down it, so a mark is a road you build for a drop that may not take it.</p>
+    <p>You can race a friend by sending them a link. Or leave the race out of it and just sit at the window. There’s no timer and nothing to win, only the rain and whatever is outside.</p>
+
+    <fieldset class="windows" id="windows">
+      <legend>Ten windows. Try one.</legend>
+      <div>
+        <label><input type="radio" name="w" value="front" checked>The Front</label>
+        <label><input type="radio" name="w" value="front-dusk">The Front, Dusk</label>
+        <label><input type="radio" name="w" value="garden">The Garden</label>
+        <label><input type="radio" name="w" value="garden-dusk">The Garden, Dusk</label>
+        <label><input type="radio" name="w" value="train">The Train</label>
+        <label><input type="radio" name="w" value="coast">The Coast</label>
+        <label><input type="radio" name="w" value="kitchen">The Kitchen, Night</label>
+        <label><input type="radio" name="w" value="street">The Street</label>
+        <label><input type="radio" name="w" value="harbour">The Harbour</label>
+        <label><input type="radio" name="w" value="neon">Neon Streets</label>
+      </div>
+      <p id="window-line" aria-live="polite">The front of the house, and the road past it.</p>
+    </fieldset>
+
+    <p class="drift-price">Coming soon to iPhone. Five of the windows are free, and one purchase, once, opens the rest and keeps the rain going with your screen off. No subscription, no ads. <a href="https://www.tapspent.in/dewdrift">More about DewDrift</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="end">
+  <img src="img/mark.webp" width="1400" height="1335" alt="" loading="lazy">
+  <div>
+    <p><i lang="la">Cineris</i> is Latin for “of ash.” It’s a small independent studio, and these are its first two games.</p>
+    <p>If you’d like to say something about either of them, write to <a href="mailto:support@tapspent.in">support@tapspent.in</a>. A person reads it.</p>
+    <p class="small">© 2026 Cineris Studio. Pool Noir is a work of fiction.</p>
+  </div>
+</footer>
+
+<script src="site.js" defer></script>
+</body>
+</html>

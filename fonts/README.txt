@@ -1,0 +1,4 @@
+jost.woff2               Jost, The Jost Project Authors. SIL Open Font License 1.1 (OFL.txt). Cut down to Latin.
+pool-noir-display.woff2  Pool Noir Display, the game's own font. Modified 2026 from Anton (The Anton Project
+                         Authors, https://github.com/googlefonts/AntonFont). SIL Open Font License 1.1 (OFL.txt).
+special-elite.woff2      Special Elite, Astigmatic. Apache License 2.0 (APACHE.txt). Cut down to Latin.
