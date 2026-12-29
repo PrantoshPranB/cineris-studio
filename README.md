@@ -1,18 +1,17 @@
 # Cineris Studio
 
-The studio's website: https://prantoshpranb.github.io/cineris-studio/
+The studio's website. Plain HTML, CSS and JavaScript: no build step, no libraries, nothing to install.
 
-Plain HTML, CSS and JavaScript. Nothing to install or build.
+- `index.html`, `style.css`, `js/studio.js`: the studio, and Pool Noir (how the story starts, a shot you can play, the gift, the rooms, the people, After Hours)
+- `dewdrift/index.html`, `dewdrift.css`, `js/dewdrift.js`: DewDrift's own page
+- `js/physics.js`: Pool Noir's ball physics, carried over from the game. If the game's numbers change (`Physics/`, `Feel.swift`, `Media/venue_feel.json`, `Gear.swift`), change them here too
+- `js/balls.js`: draws the balls from the game's own ball pictures
+- `js/race.js`, `film/dewdrift-train.mp4`: a real race recorded from DewDrift, with the train window's sounds, used on both pages
+- `film/pool-noir-line.mp4`: the gift's line, the game's own `Media/the_calling.mp4` cut before it fades out
+- `js/sound.js`: every sound on the site. Nothing plays until somebody presses something
 
-- `index.html` the page and all of its words
-- `style.css` the look; the studio, Pool Noir and DewDrift each have their own part
-- `site.js` the ash on the logo, the title film, the city map and DewDrift's window
-- `img`, `film`, `fonts` pictures, the Pool Noir title film, and the three fonts with their licenses
+To look at it here: `python3 -m http.server 8931` in this folder, then http://127.0.0.1:8931/
 
-To see it on your own machine, run `python3 -m http.server` in this folder and open http://localhost:8000.
+The pictures of the rooms are the game itself, taken in the simulator with the HUD off (`-PoolStop`, `-PoolEye`, `-PoolNoHUD`).
 
-To publish a change, push to `main`. GitHub Pages updates in about a minute.
-
-If the site moves to its own domain, change the address in the `canonical`, `og:url` and `og:image` lines at the top of `index.html`.
-
-The games' art, film, names and logo belong to Cineris Studio and are not free to reuse.
+Fonts are in `fonts/` with their licenses. The art and sounds belong to Cineris Studio.

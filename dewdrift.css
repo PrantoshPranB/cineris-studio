@@ -1,0 +1,50 @@
+/* DewDrift's own page: a dark carriage, one lit window. The serif is the one the game uses. */
+
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; background: #10151d; }
+body { --side: clamp(20px, 5vw, 80px); --in: min(1120px, 100% - 2 * var(--side)); background: #10151d; color: #dfe5ee; font: 400 clamp(1.15rem, 1.45vw, 1.32rem)/1.6 ui-serif, "New York", "Iowan Old Style", Georgia, serif; overflow-x: clip; }
+img, video { display: block; max-width: 100%; height: auto; }
+button { font: inherit; border: 0; cursor: pointer; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+p { text-wrap: pretty; }
+h1 { font-weight: 400; font-size: clamp(3rem, 7vw, 6.2rem); line-height: 1.05; letter-spacing: -.015em; }
+h2 { font-weight: 400; font-size: clamp(1.8rem, 3vw, 2.7rem); line-height: 1.18; letter-spacing: -.01em; text-wrap: balance; }
+
+.games { position: absolute; z-index: 1; top: 14px; left: calc(max(var(--side), (100% - 1120px) / 2) - 12px); display: flex; gap: 8px; }
+.games a { padding: 10px 12px; font-size: 1.1rem; text-decoration: none; }
+.games a:hover { text-decoration: underline; }
+
+.open { width: var(--in); min-height: 100svh; margin: 0 auto; padding: 4svh 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: clamp(36px, 8vw, 130px); }
+.race { position: relative; order: 2; width: min(44vw, 92svh * .462); }
+.race video { width: 100%; border-radius: clamp(24px, 3vw, 46px); background: #1a212b; }
+.sound { position: absolute; left: 50%; bottom: 5.5%; translate: -50% 0; min-height: 46px; padding: 0 22px; border-radius: 99px; background: rgb(8 11 16 / .74); color: #fff; font-size: 1.05rem; line-height: 1; white-space: nowrap; }
+.race video[controls] + .sound { bottom: 17%; }
+.sound:hover, .sound[aria-pressed="true"] { background: #dfe5ee; color: #10151d; }
+.lead { margin: .55em 0 1.1em; font-size: clamp(1.5rem, 2.5vw, 2.2rem); line-height: 1.3; text-wrap: balance; }
+.open p + p { margin-top: 1em; }
+.open p:not(.lead) { max-width: 25em; }
+
+.telling { width: var(--in); margin: clamp(80px, 10vw, 150px) auto 0; display: grid; grid-template-columns: 5fr 7fr; gap: 18px clamp(28px, 6vw, 90px); }
+.telling p { max-width: 33em; }
+.telling p + p { margin-top: 1.1em; }
+
+.ten { width: min(1480px, 100% - 2 * var(--side)); margin: clamp(90px, 12vw, 190px) auto 0; }
+.ten p { max-width: 36em; margin: .8em 0 2em; }
+.ten ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px clamp(8px, 1.2vw, 18px); font-size: 1rem; }
+.ten img { width: 100%; aspect-ratio: 5 / 7.4; object-fit: cover; margin-bottom: 10px; filter: brightness(.88); }
+
+footer { width: var(--in); margin: clamp(90px, 11vw, 170px) auto 0; padding: 26px 0 60px; border-top: 1px solid rgb(223 229 238 / .28); font-size: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 14px clamp(24px, 4vw, 56px); }
+footer > a { display: flex; align-items: center; gap: 14px; }
+footer img { width: 58px; border-radius: 50%; }
+
+@media (max-width: 760px) {
+  .games { position: static; padding: 6px 0 6px calc(var(--side) - 12px); }
+  .open { width: 100%; padding: 0; grid-template-columns: 1fr; gap: 34px; }
+  .race { order: 0; width: 100%; }
+  .race video { height: calc(100svh - 108px); object-fit: cover; object-position: 50% 35%; border-radius: 0; }
+  .open > div:last-child { padding: 0 var(--side); }
+  .telling { grid-template-columns: 1fr; }
+  .ten ul { grid-template-columns: repeat(2, 1fr); }
+}
