@@ -14,4 +14,4 @@ To look at it here: `python3 -m http.server 8931` in this folder, then http://12
 
 The pictures of the rooms are the game itself, taken in the simulator with the HUD off (`-PoolStop`, `-PoolEye`, `-PoolNoHUD`).
 
-Fonts are in `fonts/` with their licenses. The art and sounds belong to Cineris Studio.
+Only the games' own fonts are used: Pool Noir's two are in `fonts/` with their licenses, DewDrift's is Apple's New York. The art and sounds belong to Cineris Studio.

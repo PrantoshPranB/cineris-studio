@@ -2,7 +2,7 @@
 
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; background: #10151d; }
-body { --side: clamp(20px, 5vw, 80px); --in: min(1120px, 100% - 2 * var(--side)); background: #10151d; color: #dfe5ee; font: 400 clamp(1.15rem, 1.45vw, 1.32rem)/1.6 ui-serif, "New York", "Iowan Old Style", Georgia, serif; overflow-x: clip; }
+body { --side: clamp(20px, 5vw, 80px); --in: min(1120px, 100% - 2 * var(--side)); background: #10151d; color: #dfe5ee; font: 400 clamp(1.15rem, 1.45vw, 1.32rem)/1.6 ui-serif, "New York", Georgia, serif; overflow-x: clip; }
 img, video { display: block; max-width: 100%; height: auto; }
 button { font: inherit; border: 0; cursor: pointer; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
