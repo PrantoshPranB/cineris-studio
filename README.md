@@ -11,6 +11,7 @@ The studio's website. Plain HTML, CSS and JavaScript: no build step, no librarie
 - `js/balls.js`: draws the balls from the game's own ball pictures
 - `js/race.js`, `film/dewdrift-train.mp4`: a real race recorded from DewDrift, with the train window's sounds, used on both pages
 - `film/pool-noir-line.mp4`: the gift's line, the game's own `Media/the_calling.mp4` cut before it fades out
+- `film/pool-noir-trailer.mp4`, `img/trailer.webp`: the trailer, made smaller for the web from `Pool Noir Trailer - FINAL 16x9.mp4` (H.264, CRF 25, sound copied as it was; 110 MB down to 22 MB). It loads only when somebody presses play
 - `js/sound.js`: every sound on the site. Nothing plays until somebody presses something
 
 To look at it here: `python3 -m http.server 8931` in this folder, then http://127.0.0.1:8931/

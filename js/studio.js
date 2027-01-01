@@ -95,6 +95,21 @@ if (!still) {
 
 
 
+// ---------- the trailer: the picture and one button until somebody presses it, then the browser's own player ----------
+
+{
+  const box = $('.trailer'), film = $('video', box), button = $('button', box);
+  film.controls = false;
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    button.hidden = true;
+    film.controls = true;
+    film.play().catch(() => {});
+  });
+  film.addEventListener('play', () => button.hidden = true);
+}
+
+
 // ---------- the gift: the line plays once as you reach it, then stays ----------
 
 {
