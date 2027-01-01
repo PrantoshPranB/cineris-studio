@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["28J575X4M2.com.prantosh.poolnoir"],
+        "components": [
+          { "/": "/shot/*", "comment": "A shot sent from Pool Noir" },
+          { "/": "/shot" }
+        ]
+      }
+    ]
+  }
+}

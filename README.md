@@ -4,6 +4,8 @@ The studio's website. Plain HTML, CSS and JavaScript: no build step, no librarie
 
 - `index.html`, `style.css`, `js/studio.js`: the studio, and Pool Noir (how the story starts, a shot you can play, the gift, the rooms, the people, After Hours)
 - `dewdrift/index.html`, `dewdrift.css`, `js/dewdrift.js`: DewDrift's own page
+- `shot/index.html`, `shot.css`, `js/shot.js`: the page a shot sent from Pool Noir opens where the game isn't installed. The shot is in the link, after the `#`; the game writes those bytes (`PoolGame/Game/SavedReel.swift`, `SentShot`), so change both together. Once the game is out, put its App Store page in `STORE` at the top of `js/shot.js`
+- `.well-known/apple-app-site-association`, `vercel.json`: tell iPhones and Macs that `/shot` links belong to Pool Noir, so they open the game where it's installed
 - `js/physics.js`: Pool Noir's ball physics, carried over from the game. If the game's numbers change (`Physics/`, `Feel.swift`, `Media/venue_feel.json`, `Gear.swift`), change them here too
 - `js/balls.js`: draws the balls from the game's own ball pictures
 - `js/race.js`, `film/dewdrift-train.mp4`: a real race recorded from DewDrift, with the train window's sounds, used on both pages

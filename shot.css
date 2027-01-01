@@ -1,0 +1,16 @@
+/* A shot sent from Pool Noir (shot/): the table as it stood, and the way into the game. Everything on one screen. */
+
+.sent main { min-height: 100svh; display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; justify-items: center; align-content: center; gap: 10px; padding: clamp(18px, 4svh, 44px) var(--side) 22px; text-align: center; }
+.sent h1 { font: 400 clamp(2rem, 5.2vw, 4rem)/1.05 var(--display); text-transform: uppercase; color: var(--paper); text-wrap: balance; }
+.sent #task { font-size: clamp(1.1rem, 1.6vw, 1.35rem); text-wrap: balance; }
+.sent #task b { color: var(--gold); font-weight: 400; }
+.felt { position: relative; margin: 10px auto; aspect-ratio: 2.2612 / 1.2706; width: min(100%, 1000px, (100svh - 400px) * 1.7796); min-width: min(100%, 320px); }
+.felt[hidden] { display: none; }
+.felt canvas { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+.ways { display: grid; justify-items: center; gap: 12px; max-width: 32em; }
+.ways p { text-wrap: balance; }
+.play { padding: 17px 30px 15px; background: var(--sun); color: #fff; font: 400 1.4rem/1 var(--display); text-transform: uppercase; letter-spacing: .02em; text-decoration: none; }
+.play:hover { background: #f05a3a; }
+.play[hidden] { display: none; }
+
+@media (max-aspect-ratio: 1/1) { .felt { aspect-ratio: 1.2706 / 2.2612; width: min(78vw, (100svh - 360px) * .5619); min-width: 0; } }
