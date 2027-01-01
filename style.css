@@ -84,6 +84,7 @@ a:hover { text-decoration-thickness: 2px; }
 .watch span { font: 400 1rem/1 var(--typed); opacity: .8; text-transform: none; letter-spacing: 0; }
 .watch:hover::before { border-left-color: #f05a3a; }
 .watch:focus-visible { outline-offset: -6px; }
+.trailer-elsewhere { margin-top: 16px; padding: 0 var(--side); text-align: center; font-size: 1rem; opacity: .75; }
 
 /* pictures from the game, with words over their dark end */
 .across, .hours { position: relative; margin-top: var(--gap); }
