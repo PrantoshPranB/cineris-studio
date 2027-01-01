@@ -86,8 +86,10 @@ a:hover { text-decoration-thickness: 2px; }
 .across .words, .hours .words { position: relative; margin-top: clamp(-120px, -7vw, -50px); }
 
 /* the shot. Table, tip, power and Shoot always share one screen. */
-html:not(.js) :is(.try, .lay canvas) { display: none; }
-.try { --row: 96px; --said: 64px; margin: clamp(56px, 7vw, 110px) auto 0; padding: 12px 0; width: min(100% - 32px, 1240px); }
+html:not(.js) :is(.try, .go-on, .lay canvas) { display: none; }
+.take { margin-top: var(--gap); }
+.noir .looked-up { margin-top: clamp(40px, 5vw, 76px); }
+.try { --row: 96px; --said: 64px; margin: clamp(32px, 4vw, 60px) auto 0; padding: 12px 0; width: min(100% - 32px, 1240px); }
 .try-table { position: relative; aspect-ratio: 2.2612 / 1.2706; width: min(100%, (100svh - var(--row) - var(--said) - 44px) * 1.7796); margin: 0 auto; }
 .try-table canvas { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
 #stroke { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 0 clamp(16px, 3vw, 34px); align-items: center; width: min(100%, 640px); margin: 8px auto 0; }
